@@ -1,0 +1,47 @@
+{
+ "sku": "CAIN-A75-040",
+ "product": "Creative Tool Boundary Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIVE",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-040, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "22180bb150d040ee4007a53b73de6e23307bef223cf175f05e5768c69f373755",
+   "bytes": 554
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "af5405afc79bee35eb90cc80f2102afc42a2bf8301d61b5540846fbdc34797a4",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "45211285bf858c8108b7b91710ba0e99df2ecb37ac5e7f84fe472fd3400d5968",
+   "bytes": 1168
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "4d194575a4c207579c3ce4200eaf37b874d843e4e05afbfd51c004b686baa066",
+   "bytes": 9897
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "89565de487445a1536b05a6e86038f4591abd6f31118cc27eb9659dd70ebe1b7",
+   "bytes": 13028
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
